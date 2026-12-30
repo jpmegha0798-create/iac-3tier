@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate*
+tfplan
+.aws-config
+*.csv
+*.pem
+*.tfvars
