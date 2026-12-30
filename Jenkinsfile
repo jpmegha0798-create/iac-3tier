@@ -4,7 +4,7 @@ pipeline {
   parameters {
     choice(name: 'ENVIRONMENT', choices: ['dev', 'qa', 'prod'])
     choice(name: 'ACTION', choices: ['plan', 'apply', 'destroy'])
-    string(name: 'AWS_REGION', defaultValue: 'ap-south-1')
+        string(name: 'AWS_REGION', defaultValue: 'ap-southeast-2')
     string(name: 'STATE_BUCKET', defaultValue: '', description: 'From scripts/bootstrap.sh')
     string(name: 'DEPLOY_ROLE_ARN', defaultValue: '', description: 'From bootstrap/')
     string(name: 'ALERT_EMAIL', defaultValue: '', description: 'Alarm recipient')
